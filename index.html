@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>الحصون الخمسة</title>
+<meta name="claude:search" content="مخطط يومي لحفظ ومراجعة القرآن بطريقة الحصون الخمسة: حفظ جديد، مراجعة القريب والبعيد بالأنابيب، تحضير، وقراءة مستمرة. يحسب مهام اليوم من مكانك في المصحف، ويسجل الإنجاز بالكسور، ويعرض الأسابيع الاثنين والخمسين. بتصميم أخضر هادئ للتليفون.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EBF1ED;--cd:#fff;--ink:#12332D;--mu:#5B746D;--ac:#17795B;--ab:#DDF0E8;--go:#B7862A;--ln:#D0DDD6;--wn:#B4472F;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0D1916;--cd:#152622;--ink:#E4F0EA;--mu:#8FA9A1;--ac:#4DC49A;--ab:#1B3A32;--go:#E0B04F;--ln:#25423B;--wn:#E58A72}}
+:root[data-theme="dark"]{--bg:#0D1916;--cd:#152622;--ink:#E4F0EA;--mu:#8FA9A1;--ac:#4DC49A;--ab:#1B3A32;--go:#E0B04F;--ln:#25423B;--wn:#E58A72}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font-family:Tajawal,"Segoe UI",Tahoma,system-ui,sans-serif;font-size:16px}
+header{display:flex;align-items:center;gap:8px;padding:10px 14px}
+header h1{font-size:19px;font-weight:800;flex:1}
+#wk{background:var(--ac);color:#fff;border:0;border-radius:20px;padding:7px 13px;font:700 14px inherit;font-family:inherit}
+.ib{width:40px;height:40px;border-radius:12px;border:1.5px solid var(--ln);background:var(--cd);color:var(--ink);font-size:18px}
+.ib.on{border-color:var(--ac);background:var(--ab)}
+main{flex:1;overflow-y:auto;padding:4px 14px 24px}
+h2{font-size:22px;font-weight:800;margin:6px 0 2px}
+.sub{color:var(--mu);margin-bottom:12px}
+.fs{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:10px 0 14px}
+.sg{text-align:center;font-size:12px;color:var(--mu)}
+.sg i{display:block;height:34px;border-radius:8px;border:1.5px solid var(--ln);background:linear-gradient(to top,var(--ac) var(--p),var(--cd) var(--p));margin-bottom:4px}
+.sg.x{opacity:.35}
+.c{background:var(--cd);border:1.5px solid var(--ln);border-radius:14px;padding:14px;margin-bottom:10px;border-inline-start:6px solid var(--ln)}
+.c.dn{border-inline-start-color:var(--ac);background:var(--ab)}
+.c.cur{border-color:var(--go);border-inline-start-color:var(--go)}
+.h{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.h b{font-size:18px}.h i{font-style:normal;font-size:12px;color:var(--mu)}
+.c p{margin:6px 0;line-height:1.6}
+.m{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--mu);font-size:14px;margin-bottom:8px}
+.ok{color:var(--ac);font-weight:700}
+.b{display:flex;gap:8px;flex-wrap:wrap}
+button{font-family:inherit}
+.b button,.sh button.p,.gh{min-height:46px;padding:0 16px;border-radius:12px;font-size:16px;font-weight:700;border:1.5px solid var(--ac);background:var(--cd);color:var(--ac)}
+.b .p,.sh .p{background:var(--ac);color:#fff}
+.gh{width:100%;margin:4px 0 12px;border-color:var(--ln);color:var(--mu);font-weight:500}
+nav{display:grid;grid-template-columns:repeat(4,1fr);border-top:1.5px solid var(--ln);background:var(--cd)}
+nav button{border:0;background:none;color:var(--mu);padding:9px 0 8px;font-size:13px;font-weight:700}
+nav button b{display:block;font-size:18px;font-weight:400}
+nav button.on{color:var(--ac);box-shadow:inset 0 3px 0 var(--ac)}
+.yg{display:grid;grid-template-columns:repeat(13,1fr);gap:5px;margin:12px 0}
+.w{aspect-ratio:1;border-radius:7px;border:1.5px dashed var(--ln);background:none;color:var(--mu);font-size:11px;padding:0}
+.w.dn{border:0;background:var(--ac);color:#fff;opacity:var(--o,1)}
+.w.ms{border-style:solid;color:var(--wn);border-color:var(--wn)}
+.w.cu{border:2px solid var(--go);background:var(--go);color:#fff;font-weight:800}
+.lg{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--mu)}
+.tb{height:8px;border-radius:4px;background:var(--ln);overflow:hidden}.tb i{display:block;height:100%;background:var(--ac)}
+.big{font-size:44px;font-weight:800;line-height:1.1}
+.nt{color:var(--mu);font-size:14px;line-height:1.6;margin-top:10px}
+.kv{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--ln)}
+.sh{position:fixed;inset:0;background:#0007;display:flex;align-items:flex-end;z-index:20}
+.sh>div{background:var(--cd);width:100%;max-height:88%;overflow:auto;border-radius:20px 20px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom,0px))}
+.sh h3{font-size:20px;margin-bottom:6px}
+.sh p{color:var(--mu);margin-bottom:10px;line-height:1.6}
+.sh .p,.sh .s{width:100%;margin-top:8px;min-height:48px;border-radius:12px;font-size:16px;font-weight:700}
+.sh .s{background:none;border:1.5px solid var(--ac);color:var(--ac)}
+.ch{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.ch button{min-width:56px;min-height:48px;border-radius:12px;border:1.5px solid var(--ac);background:var(--ab);color:var(--ink);font-size:17px;font-weight:700}
+.cu{display:flex;gap:8px;margin-top:6px}
+input[type=number],input[type=time]{font:inherit;color:var(--ink);background:var(--bg);border:1.5px solid var(--ln);border-radius:10px;padding:9px;width:96px;text-align:center}
+.cu input{flex:1;width:auto}.cu button{padding:0 18px;border-radius:12px;border:0;background:var(--ac);color:#fff;font-weight:700}
+label{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:7px 0;line-height:1.4}
+label.ck{justify-content:flex-start}label.ck input{width:22px;height:22px}
+h4{margin:14px 0 2px;font-size:15px;color:var(--ac)}
+textarea{width:100%;height:110px;font:inherit;background:var(--bg);color:var(--ink);border:1.5px solid var(--ln);border-radius:10px;padding:8px}
+#tm{position:fixed;inset-inline:12px;bottom:calc(72px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);border-radius:16px;padding:12px 14px;display:none;align-items:center;gap:10px;z-index:10}
+#tm.on{display:flex}#tm div{flex:1}#tm small{opacity:.75;display:block}#tm output{font-size:30px;font-weight:800;font-variant-numeric:tabular-nums}
+#tm button{min-width:44px;height:44px;border-radius:12px;border:0;background:var(--bg);color:var(--ink);font-weight:700;font-size:15px}
+#ts{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));inset-inline:20px;background:var(--ink);color:var(--bg);border-radius:12px;padding:12px;text-align:center;z-index:30;display:none}
+</style>
+</head>
+<body>
+<header><h1>الحصون الخمسة</h1><button id="wk" onclick="settings()"></button><button class="ib" id="aw" onclick="awk()" aria-label="إبقاء الشاشة مفتوحة">🔆</button><button class="ib" onclick="thm()" aria-label="الوضع الداكن">🌓</button><button class="ib" onclick="settings()" aria-label="الإعدادات">⚙️</button></header>
+<main id="mn"></main>
+<div id="tm"></div><div id="ts"></div><div id="shw"></div>
+<nav id="nv"></nav>
+<script>
+const K='hosn5',DN=['السبت','الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة'],FN={1:'الختمة',2:'التحضير',3:'البعيد',4:'القريب',5:'الحفظ'},TOT=604;
+const $=s=>document.querySelector(s),AR='٠١٢٣٤٥٦٧٨٩',n=x=>String(x).replace(/\d/g,d=>AR[d]).replace('.','٫');
+const fr=x=>{x=Math.round(x*4)/4;const w=Math.floor(x),g={0:'',.25:'¼',.5:'½',.75:'¾'}[x-w];return (w||!g?n(w):'')+g};
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'),TD=()=>iso(new Date());
+const dayIdx=(o=0)=>(((new Date().getDay()+1)%7+o)%7+7)%7;
+const def=()=>{const d=new Date();d.setDate(d.getDate()-(d.getDay()+1)%7);return{ok:0,P:2,sp:1,wk:1,ws:iso(d),T:{pre:15,new:15,night:25,week:10,read:40,listen:20,pm:1},hide:{},carry:{},cn:{},last:'',d0:null,log:{},off:{},aw:0,th:'',rem:{night:'22:00',pre:'',rev:''},wl:{}}};
+let S,tab='today',tm=null,wl=null;
+try{S=Object.assign(def(),JSON.parse(localStorage.getItem(K)||'{}'));S.T=Object.assign(def().T,S.T)}catch(e){S=def()}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+function roll(){const t=TD();if(S.last!==t){S.carry=S.cn||{};S.cn={};S.last=t}
+ if(!S.d0||S.d0.d!==t)S.d0={d:t,P:S.P};
+ const a=new Date(S.ws+'T00:00'),b=new Date(t+'T00:00'),df=Math.round((b-a)/864e5);
+ if(df>=7){const k=Math.floor(df/7);S.wk=Math.min(52,S.wk+k);a.setDate(a.getDate()+7*k);S.ws=iso(a)}save()}
+function plan(o=0){const sp=S.sp,P=S.d0.P+o*sp,Pi=Math.floor(P+1e-9),np=Pi+1,nc=Math.max(0,Math.min(20,Pi-2)),F=Math.max(0,Pi-22),di=dayIdx(o),far=[];let fc=0;
+ for(let c=0;c*40<F;c++)if(c%7===di){const a=3+40*c,b=Math.min(a+39,2+F);far.push([a,b]);fc+=b-a+1}
+ const wa=Math.floor(S.d0.P+(7-dayIdx(0))*sp+1e-9)+1;
+ return{np,nc,near:nc?[Pi-nc+1,Pi]:null,far,fc,tp:Math.floor(P+sp+1e-9)+1,wa,wb:wa+Math.max(1,Math.ceil(7*sp))-1}}
+function tasks(){const p=plan(),T=S.T,c=S.carry,o=S.off[TD()],L=[],pg=(a,b)=>'من ص '+n(a)+' إلى ص '+n(b);
+ const add=(id,f,nm,ds,mn,tg,u)=>{if(!S.hide[f]&&!(o&&['pre','new','night','week'].includes(id)))L.push({id,f,nm,ds,mn,tg,u})};
+ add('pre',2,'التحضير القبلي','اقرأ ص '+n(p.np)+' بحدر وتركيز قبل الحفظ مباشرة',T.pre,0);
+ add('new',5,'الحفظ الجديد','ص '+n(p.np)+(S.d0.P%1?' (تكملة)':''),T.new,S.sp+(c.new||0),'صفحة');
+ if(p.near)add('near',4,'مراجعة القريب',pg(p.near[0],p.near[1]),p.nc*T.pm,p.nc+(c.near||0),'صفحة');
+ if(p.fc)add('far',3,'مراجعة البعيد (الأنبوبة)',p.far.map(r=>pg(r[0],r[1])).join(' و'),p.fc*T.pm,p.fc+(c.far||0),'صفحة');
+ add('night',2,'التحضير الليلي','ص '+n(p.tp)+' قبل النوم، ثم استماع',T.night,0);
+ add('week',2,'التحضير الأسبوعي',pg(p.wa,p.wb)+' (حفظ الأسبوع القادم)',T.week,0);
+ add('read',1,'القراءة المستمرة','جزءان قراءة حدر',T.read,40+(c.read||0),'صفحة');
+ add('listen',1,'الاستماع','حزب واحد من ختمة مرتلة',T.listen,1+(c.listen||0),'حزب');
+ return L}
+const find=id=>tasks().find(x=>x.id===id);
+function toast(m){const e=$('#ts');e.textContent=m;e.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display='none',2600)}
+function sheet(h){$('#shw').innerHTML='<div class="sh" onclick="if(event.target===this)closeS()"><div>'+h+'</div></div>'}
+const closeS=()=>$('#shw').innerHTML='';
+function setLog(id,a,t){const k=TD();S.log[k]=S.log[k]||{};const pv=(S.log[k][id]||{}).a||0;S.log[k][id]={a,t};
+ if(id==='new'){S.P=Math.round((S.P+a-pv)*100)/100;S.wl[S.wk]=Math.max(0,(S.wl[S.wk]||0)+a-pv)}
+ save();closeS();draw();
+ if(a<t-1e-9)sheet(`<h3>أقل من الهدف</h3><p>الباقي ${fr(t-a)} ${find(id).u}. تحب إيه؟</p><button class="p" onclick="sf('${id}',${t-a},1)">الباقي يتضاف على بكرة</button><button class="s" onclick="sf('${id}',0,2)">أكمل من مكاني</button><button class="s" onclick="sf('${id}',0,3)">أقرر بعدين</button>`)}
+function sf(id,r,m){const l=S.log[TD()][id];delete l.later;if(m===1)S.cn[id]=r;else S.cn[id]=0;if(m===3)l.later=1;save();closeS();draw()}
+function done(id){const t=find(id);setLog(id,t.tg||1,t.tg||1)}
+function fin(id,a){if(!(a>=0))return toast('اكتب رقم صحيح');setLog(id,a,find(id).tg)}
+function undo(id){const k=TD(),l=S.log[k][id];if(id==='new'){S.P=Math.round((S.P-l.a)*100)/100;S.wl[S.wk]=Math.max(0,(S.wl[S.wk]||0)-l.a)}delete S.log[k][id];save();draw()}
+function amt(id){const t=find(id),ch=id==='new'?[.25,.5,.75,1,1.25,1.5,2]:[...new Set([.25,.5,.75,1].map(x=>Math.round(t.tg*x*4)/4))];
+ sheet(`<h3>${t.nm}</h3><p>الهدف ${fr(t.tg)} ${t.u}. حققت كام؟</p><div class="ch">${ch.map(x=>`<button onclick="fin('${id}',${x})">${x===.75&&id==='new'?'¾ إلا ربع':fr(x)}</button>`).join('')}</div><div class="cu"><input id="cv" type="number" step="0.25" inputmode="decimal" placeholder="رقم آخر"><button onclick="fin('${id}',+$('#cv').value)">سجّل</button></div>`)}
+function off(){S.off[TD()]=!S.off[TD()];save();draw()}
+/* wake lock */
+async function lock(){if(!('wakeLock' in navigator)){toast('متصفحك لا يدعم إبقاء الشاشة مفتوحة');return}
+ try{if(wl)return;wl=await navigator.wakeLock.request('screen');wl.addEventListener('release',()=>{wl=null;ui()})}catch(e){toast('تعذّر إبقاء الشاشة مفتوحة')}ui()}
+function unlock(){if(wl){wl.release();wl=null}}
+function awk(){S.aw=S.aw?0:1;save();S.aw?lock():unlock();ui()}
+const ui=()=>$('#aw').classList.toggle('on',!!wl);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){roll();draw();if(S.aw||tm)lock()}});
+/* timer */
+function timer(id){const t=find(id);tm={id,nm:t.nm,end:Date.now()+Math.round(t.mn*60)*1000,run:1,left:0,fin:0};lock();tmr()}
+function tmr(){clearInterval(tmr.i);tmr.i=setInterval(tick,400);tick()}
+function tick(){if(!tm)return;if(tm.run)tm.left=Math.max(0,tm.end-Date.now());
+ if(tm.run&&tm.left<=0){tm.run=0;tm.fin=1;clearInterval(tmr.i);beep();if(!S.aw)unlock()}
+ const s=Math.ceil(tm.left/1000),m=String(Math.floor(s/60)).padStart(2,'0'),r=String(s%60).padStart(2,'0'),e=$('#tm');e.className='on';
+ e.innerHTML=`<div><small>${tm.nm}</small><output>${n(m)}:${n(r)}</output></div>`+(tm.fin?`<button onclick="done('${tm.id}');tx()">تم ✔</button>`:`<button onclick="tp()">${tm.run?'إيقاف':'تكملة'}</button><button onclick="tm.end+=300000">+٥</button>`)+`<button onclick="tx()">✕</button>`}
+function tp(){if(tm.run){tm.run=0}else{tm.end=Date.now()+tm.left;tm.run=1}tick()}
+function tx(){tm=null;clearInterval(tmr.i);$('#tm').className='';if(!S.aw)unlock()}
+function beep(){try{navigator.vibrate&&navigator.vibrate([300,150,300]);const c=new AudioContext();[0,.35,.7].forEach(t=>{const o=c.createOscillator(),g=c.createGain();o.frequency.value=880;g.gain.value=.2;o.connect(g);g.connect(c.destination);o.start(c.currentTime+t);o.stop(c.currentTime+t+.2)})}catch(e){}}
+/* views */
+function vToday(){const L=tasks(),lg=S.log[TD()]||{},o=S.off[TD()];let tot=0,lf=0;
+ L.forEach(t=>{tot+=t.mn;if(!lg[t.id])lf+=t.mn});
+ const fs=[1,2,3,4,5].map(f=>{const g=L.filter(t=>t.f===f),d=g.filter(t=>lg[t.id]).length;return `<div class="sg ${g.length?'':'x'}"><i style="--p:${g.length?d/g.length*100:0}%"></i>${FN[f]}</div>`}).join('');
+ const cards=L.map(t=>{const d=lg[t.id];return `<div class="c ${d?'dn':''}"><div class="h"><b>${t.nm}</b><i>الحصن ${n(t.f)}</i></div><p>${t.ds}</p><div class="m"><span>⏱ ${n(Math.round(t.mn))} د</span>${t.u?`<span>الهدف ${fr(t.tg)} ${t.u}</span>`:''}${d&&t.u?`<span class="ok">حققت ${fr(d.a)}</span>`:''}${d&&d.later?'<span>الباقي: قرار مؤجّل</span>':''}</div><div class="b">`+
+  (d?`${d.later?`<button class="p" onclick="sf2('${t.id}')">قرّر الباقي</button>`:''}${t.u?`<button onclick="amt('${t.id}')">تعديل</button>`:''}<button onclick="undo('${t.id}')">تراجع</button>`:`<button class="p" onclick="done('${t.id}')">تم ✔</button>${t.u?`<button onclick="amt('${t.id}')">الكمية</button>`:''}<button onclick="timer('${t.id}')">مؤقّت</button>`)+'</div></div>'}).join('');
+ return `<h2>${DN[dayIdx()]}</h2><p class="sub">متبقي ${n(Math.round(lf))} دقيقة من ${n(Math.round(tot))}</p><div class="fs">${fs}</div><button class="gh" onclick="off()">${o?'إلغاء يوم الراحة':'يوم راحة: مراجعة فقط'}</button>${cards}`}
+function sf2(id){const l=S.log[TD()][id];sf(id,0,2);setLog(id,l.a,l.t)}
+function vWeek(){const ti=dayIdx(0),pg=r=>'ص '+n(r[0])+' – '+n(r[1]);
+ return `<h2>جدول الأسبوع ${n(S.wk)}</h2><p class="sub">الحفظ والقريب والبعيد لكل يوم</p>`+DN.map((d,i)=>{const p=plan(i-ti),dt=new Date();dt.setDate(dt.getDate()+i-ti);const dn=(S.log[iso(dt)]||{}).new;
+  return `<div class="c ${i===ti?'cur':''}"><div class="h"><b>${d}</b>${dn?'<i class="ok">تم الحفظ ✔</i>':''}</div><p>حفظ: ص ${n(p.np)}<br>قريب: ${p.near?pg(p.near):'لا يوجد بعد'}<br>بعيد: ${p.fc?p.far.map(pg).join(' و'):'لا يوجد بعد'}</p><div class="tb"><i style="width:${p.fc/40*100}%"></i></div></div>`}).join('')+'<p class="nt">الشريط الأخضر هو أنبوبة اليوم (٤٠ صفحة). بتتملي أسبوع ورا أسبوع.</p>'}
+function need(){const R=Math.max(0,TOT-S.P);return R/(53-S.wk)}
+function vYear(){let g='';for(let w=1;w<=52;w++){const v=S.wl[w]||0,c=w===S.wk?'cu':w<S.wk?(v>0?'dn':'ms'):'';g+=`<button class="w ${c}" style="--o:${Math.min(1,.4+v/14)}" onclick="wsh(${w})">${n(w)}</button>`}
+ return `<h2>السنة</h2><p class="sub">أنت في الأسبوع ${n(S.wk)} من ٥٢</p><div class="yg">${g}</div><div class="lg"><span>أخضر: أسبوع فيه حفظ</span><span>أحمر: أسبوع فات من غير حفظ</span><span>ذهبي: الأسبوع الحالي</span></div><p class="nt">لو عاوز تختم في ٥٢ أسبوع، محتاج ${n(Math.round(need()*10)/10)} صفحة في الأسبوع من هنا.</p>`}
+function wsh(w){const v=S.wl[w]||0;sheet(`<h3>الأسبوع ${n(w)}</h3><p>${w===S.wk?'ده أسبوعك الحالي. ':''}حفظت فيه ${fr(v)} صفحة.</p>${w===S.wk?'':`<button class="p" onclick="S.wk=${w};save();closeS();draw()">اجعله أسبوعي الحالي</button>`}<button class="s" onclick="closeS()">إغلاق</button>`)}
+function vProg(){let s14=0,st=0,rs=0,rn=0;
+ for(let i=0;i<14;i++){const d=new Date();d.setDate(d.getDate()-i);const L=S.log[iso(d)]||{};s14+=(L.new||{}).a||0;if(i<7)for(const k in L){const e=L[k];if(e.t>0){rn++;rs+=Math.min(1,e.a/e.t)}else{rn++;rs++}}}
+ for(let i=0;i<400;i++){const d=new Date();d.setDate(d.getDate()-i);const L=S.log[iso(d)]||{};if(L.new&&L.new.a>0)st++;else if(i>0)break}
+ const pace=s14>0?s14/14:S.sp,R=Math.max(0,TOT-S.P),fd=new Date();fd.setDate(fd.getDate()+Math.ceil(R/pace));
+ const pr=Math.max(0,S.P-2);
+ return `<h2>التقدم</h2><p class="sub">من ص ٣ إلى ص ${n(TOT)}</p><div class="c"><div class="big">${fr(pr)}</div><p>صفحة محفوظة من ${n(TOT-2)}</p><div class="tb"><i style="width:${pr/(TOT-2)*100}%"></i></div></div><div class="c"><div class="kv"><span>أيام متتالية بحفظ</span><b>${n(st)}</b></div><div class="kv"><span>نسبة إنجاز آخر ٧ أيام</span><b>${rn?n(Math.round(rs/rn*100))+'٪':'—'}</b></div><div class="kv"><span>سرعتك الفعلية</span><b>${n(Math.round(pace*100)/100)} صفحة/يوم</b></div><div class="kv"><span>الختم المتوقع بسرعتك</span><b>${R?fd.toLocaleDateString('ar-EG',{day:'numeric',month:'long',year:'numeric'}):'تم بحمد الله'}</b></div><div class="kv"><span>لختم في ٥٢ أسبوع</span><b>${n(Math.round(need()*10)/10)} صفحة/أسبوع</b></div></div>`}
+function settings(first){const T=S.T,f=(id,l,v,st)=>`<label>${l}<input id="${id}" type="number" step="${st||1}" inputmode="decimal" value="${v}"></label>`;
+ sheet(`<h3>${first?'إعداد البداية':'الإعدادات'}</h3>`+f('sP','حافظ لحد صفحة (تقبل كسور مثل ٢٧.٥). لو لسه مبدأتش اكتب ٢',S.P,.25)+f('sS','صفحات الحفظ في اليوم',S.sp,.25)+f('sW','رقم الأسبوع من ٥٢',S.wk)+'<h4>مدة المهام بالدقيقة</h4>'+
+ [['pre','التحضير القبلي'],['new','الحفظ الجديد'],['night','التحضير الليلي'],['week','التحضير الأسبوعي'],['read','القراءة المستمرة'],['listen','الاستماع'],['pm','مراجعة كل صفحة']].map(([k,l])=>f('t_'+k,l,T[k])).join('')+
+ '<h4>الحصون المفعّلة</h4>'+[1,2,3,4,5].map(i=>`<label class="ck"><input type="checkbox" id="h${i}" ${S.hide[i]?'':'checked'}>الحصن ${n(i)}: ${FN[i]}</label>`).join('')+
+ `<h4>مواعيد التذكير</h4><label>التحضير الليلي<input id="r1" type="time" value="${S.rem.night}"></label><label>التحضير القبلي<input id="r2" type="time" value="${S.rem.pre}"></label><label>المراجعة<input id="r3" type="time" value="${S.rem.rev}"></label><button class="s" onclick="rem()">جهّز طلب التذكيرات</button><button class="p" onclick="ssave()">${first?'ابدأ':'حفظ'}</button><button class="s" id="rs" onclick="rst()">مسح كل البيانات</button>`)}
+function ssave(){const g=id=>+$('#'+id).value;let P=g('sP');S.P=P>=2&&P<=TOT?P:2;S.sp=Math.max(.25,g('sS')||1);S.wk=Math.min(52,Math.max(1,Math.round(g('sW'))||1));
+ for(const k in S.T)S.T[k]=g('t_'+k)>0?g('t_'+k):def().T[k];[1,2,3,4,5].forEach(i=>S.hide[i]=!$('#h'+i).checked);
+ S.rem={night:$('#r1').value,pre:$('#r2').value,rev:$('#r3').value};S.ok=1;S.d0={d:TD(),P:S.P};save();closeS();draw()}
+function rem(){const r={night:$('#r1').value,pre:$('#r2').value,rev:$('#r3').value},a=[];
+ if(r.night)a.push('التحضير الليلي الساعة '+r.night);if(r.pre)a.push('التحضير القبلي والحفظ الساعة '+r.pre);if(r.rev)a.push('مراجعة القريب والبعيد الساعة '+r.rev);
+ const tx=a.length?'اضبط لي منبهات يومية في تليفوني: '+a.join('، ')+'.':'حدد مواعيد الأول.';
+ sheet(`<h3>طلب التذكيرات</h3><p>الصفحة مش بتبعت إشعارات وهي مقفولة. انسخ الكلام ده وابعته لـ Claude في المحادثة وهيضبطها كمنبهات على تليفونك.</p><textarea id="rt" readonly>${tx}</textarea><button class="p" onclick="cp()">نسخ</button><button class="s" onclick="settings()">رجوع</button>`)}
+function cp(){const e=$('#rt');e.select();try{navigator.clipboard.writeText(e.value).then(()=>toast('تم النسخ'),()=>toast('حدد النص وانسخه'))}catch(x){toast('حدد النص وانسخه')}}
+function rst(){const b=$('#rs');if(b.dataset.s){S=def();save();closeS();draw();settings(1)}else{b.dataset.s=1;b.textContent='اضغط تاني للتأكيد'}}
+function thm(){S.th=S.th==='dark'?'light':S.th==='light'?'':'dark';save();draw();toast(S.th==='dark'?'داكن':S.th==='light'?'فاتح':'تلقائي')}
+const V={today:vToday,week:vWeek,year:vYear,prog:vProg},NV=[['today','◉','النهاردة'],['week','▦','الأسبوع'],['year','▤','السنة'],['prog','◔','التقدم']];
+function go(t){tab=t;$('#mn').scrollTop=0;draw()}
+function draw(){roll();document.documentElement.dataset.theme=S.th;$('#mn').innerHTML=V[tab]();$('#wk').textContent='الأسبوع '+n(S.wk)+' من ٥٢';
+ $('#nv').innerHTML=NV.map(([k,i,l])=>`<button class="${k===tab?'on':''}" onclick="go('${k}')"><b>${i}</b>${l}</button>`).join('');ui()}
+draw();if(S.aw)lock();if(!S.ok)settings(1);
+</script>
+</body>
+</html>
